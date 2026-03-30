@@ -1,2 +1,2 @@
-# ym-ai-assistant
+# ai-assistant
 ai心理健康助手
